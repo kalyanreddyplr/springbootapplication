@@ -46,6 +46,10 @@ public class DeliverynoteService {
         dn.setSrc_loc_name(LocationRepo.findLocationName(request.getSupLocCode()));
         dn.setDest_loc_name(LocationRepo.findDestLocationName(request.getRecLocCode()));
         dn.setStatus(2);
+        
+        
+        
+        
         dn.setBilling_type("STO");
 
         List<DeliveryNoteDetailEntity> delivery_detail = new ArrayList<>();

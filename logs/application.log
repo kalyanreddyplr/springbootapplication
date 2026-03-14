@@ -1,26 +1,27 @@
-2025-04-05T06:06:20.754+05:30  INFO 7576 --- [sap] [main] com.sap.SapApplication                   : Starting SapApplication using Java 21.0.6 with PID 7576 (D:\virat\springbootapplication\target\classes started by qq in D:\virat\springbootapplication)
-2025-04-05T06:06:20.762+05:30  INFO 7576 --- [sap] [main] com.sap.SapApplication                   : No active profile set, falling back to 1 default profile: "default"
-2025-04-05T06:06:22.268+05:30  INFO 7576 --- [sap] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
-2025-04-05T06:06:22.451+05:30  INFO 7576 --- [sap] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 164 ms. Found 10 JPA repository interfaces.
-2025-04-05T06:06:23.485+05:30  INFO 7576 --- [sap] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
-2025-04-05T06:06:23.517+05:30  INFO 7576 --- [sap] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
-2025-04-05T06:06:23.518+05:30  INFO 7576 --- [sap] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.39]
-2025-04-05T06:06:23.900+05:30  INFO 7576 --- [sap] [main] org.apache.jasper.servlet.TldScanner     : At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
-2025-04-05T06:06:23.911+05:30  INFO 7576 --- [sap] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
-2025-04-05T06:06:23.913+05:30  INFO 7576 --- [sap] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 3015 ms
-2025-04-05T06:06:24.167+05:30  INFO 7576 --- [sap] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
-2025-04-05T06:06:35.575+05:30  INFO 7576 --- [sap] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
-2025-04-05T06:06:35.805+05:30  INFO 7576 --- [sap] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.11.Final
-2025-04-05T06:06:35.943+05:30  INFO 7576 --- [sap] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
-2025-04-05T06:06:36.839+05:30  INFO 7576 --- [sap] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
-2025-04-05T06:06:36.922+05:30  INFO 7576 --- [sap] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
-2025-04-05T06:06:47.947+05:30  WARN 7576 --- [sap] [main] o.h.engine.jdbc.spi.SqlExceptionHelper   : SQL Error: 0, SQLState: 08001
-2025-04-05T06:06:47.948+05:30 ERROR 7576 --- [sap] [main] o.h.engine.jdbc.spi.SqlExceptionHelper   : The connection attempt failed.
-2025-04-05T06:06:47.952+05:30  WARN 7576 --- [sap] [main] o.h.e.j.e.i.JdbcEnvironmentInitiator     : HHH000342: Could not obtain connection to query metadata
+2026-03-13T10:10:35.496+05:30  INFO 16876 --- [sap] [restartedMain] com.sap.SapApplication                   : Starting SapApplication using Java 21.0.6 with PID 16876 (D:\virat\springbootapplication\target\classes started by qq in D:\virat\springbootapplication)
+2026-03-13T10:10:35.508+05:30  INFO 16876 --- [sap] [restartedMain] com.sap.SapApplication                   : No active profile set, falling back to 1 default profile: "default"
+2026-03-13T10:10:35.674+05:30  INFO 16876 --- [sap] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-03-13T10:10:35.675+05:30  INFO 16876 --- [sap] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-03-13T10:10:38.989+05:30  INFO 16876 --- [sap] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-03-13T10:10:39.242+05:30  INFO 16876 --- [sap] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 198 ms. Found 10 JPA repository interfaces.
+2026-03-13T10:10:40.718+05:30  INFO 16876 --- [sap] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8083 (http)
+2026-03-13T10:10:40.806+05:30  INFO 16876 --- [sap] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-03-13T10:10:40.807+05:30  INFO 16876 --- [sap] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.39]
+2026-03-13T10:10:41.199+05:30  INFO 16876 --- [sap] [restartedMain] org.apache.jasper.servlet.TldScanner     : At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+2026-03-13T10:10:41.212+05:30  INFO 16876 --- [sap] [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-03-13T10:10:41.214+05:30  INFO 16876 --- [sap] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 5535 ms
+2026-03-13T10:10:41.553+05:30  INFO 16876 --- [sap] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-03-13T10:10:43.532+05:30  INFO 16876 --- [sap] [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-03-13T10:10:43.764+05:30  INFO 16876 --- [sap] [restartedMain] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.11.Final
+2026-03-13T10:10:43.888+05:30  INFO 16876 --- [sap] [restartedMain] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-03-13T10:10:45.485+05:30  INFO 16876 --- [sap] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-03-13T10:10:45.681+05:30  INFO 16876 --- [sap] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-03-13T10:10:46.765+05:30  WARN 16876 --- [sap] [restartedMain] o.h.engine.jdbc.spi.SqlExceptionHelper   : SQL Error: 0, SQLState: 28000
+2026-03-13T10:10:46.766+05:30 ERROR 16876 --- [sap] [restartedMain] o.h.engine.jdbc.spi.SqlExceptionHelper   : FATAL: role "enterpricedb" does not exist
+2026-03-13T10:10:46.768+05:30  WARN 16876 --- [sap] [restartedMain] o.h.e.j.e.i.JdbcEnvironmentInitiator     : HHH000342: Could not obtain connection to query metadata
 
-org.hibernate.exception.JDBCConnectionException: unable to obtain isolated JDBC connection [The connection attempt failed.] [n/a]
-	at org.hibernate.exception.internal.SQLStateConversionDelegate.convert(SQLStateConversionDelegate.java:100) ~[hibernate-core-6.6.11.Final.jar:6.6.11.Final]
-	at org.hibernate.exception.internal.StandardSQLExceptionConverter.convert(StandardSQLExceptionConverter.java:58) ~[hibernate-core-6.6.11.Final.jar:6.6.11.Final]
+org.hibernate.exception.GenericJDBCException: unable to obtain isolated JDBC connection [FATAL: role "enterpricedb" does not exist] [n/a]
+	at org.hibernate.exception.internal.StandardSQLExceptionConverter.convert(StandardSQLExceptionConverter.java:63) ~[hibernate-core-6.6.11.Final.jar:6.6.11.Final]
 	at org.hibernate.engine.jdbc.spi.SqlExceptionHelper.convert(SqlExceptionHelper.java:108) ~[hibernate-core-6.6.11.Final.jar:6.6.11.Final]
 	at org.hibernate.engine.jdbc.spi.SqlExceptionHelper.convert(SqlExceptionHelper.java:94) ~[hibernate-core-6.6.11.Final.jar:6.6.11.Final]
 	at org.hibernate.resource.transaction.backend.jdbc.internal.JdbcIsolationDelegate.delegateWork(JdbcIsolationDelegate.java:116) ~[hibernate-core-6.6.11.Final.jar:6.6.11.Final]
@@ -59,8 +60,14 @@ org.hibernate.exception.JDBCConnectionException: unable to obtain isolated JDBC 
 	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1361) ~[spring-boot-3.4.4.jar:3.4.4]
 	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1350) ~[spring-boot-3.4.4.jar:3.4.4]
 	at com.sap.SapApplication.main(SapApplication.java:12) ~[classes/:na]
-Caused by: org.postgresql.util.PSQLException: The connection attempt failed.
-	at org.postgresql.core.v3.ConnectionFactoryImpl.openConnectionImpl(ConnectionFactoryImpl.java:364) ~[postgresql-42.7.5.jar:42.7.5]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[na:na]
+	at org.springframework.boot.devtools.restart.RestartLauncher.run(RestartLauncher.java:50) ~[spring-boot-devtools-3.4.4.jar:3.4.4]
+Caused by: org.postgresql.util.PSQLException: FATAL: role "enterpricedb" does not exist
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2733) ~[postgresql-42.7.5.jar:42.7.5]
+	at org.postgresql.core.v3.QueryExecutorImpl.readStartupMessages(QueryExecutorImpl.java:2845) ~[postgresql-42.7.5.jar:42.7.5]
+	at org.postgresql.core.v3.QueryExecutorImpl.<init>(QueryExecutorImpl.java:176) ~[postgresql-42.7.5.jar:42.7.5]
+	at org.postgresql.core.v3.ConnectionFactoryImpl.openConnectionImpl(ConnectionFactoryImpl.java:323) ~[postgresql-42.7.5.jar:42.7.5]
 	at org.postgresql.core.ConnectionFactory.openConnection(ConnectionFactory.java:54) ~[postgresql-42.7.5.jar:42.7.5]
 	at org.postgresql.jdbc.PgConnection.<init>(PgConnection.java:273) ~[postgresql-42.7.5.jar:42.7.5]
 	at org.postgresql.Driver.makeConnection(Driver.java:446) ~[postgresql-42.7.5.jar:42.7.5]
@@ -75,20 +82,10 @@ Caused by: org.postgresql.util.PSQLException: The connection attempt failed.
 	at org.hibernate.engine.jdbc.connections.internal.DatasourceConnectionProviderImpl.getConnection(DatasourceConnectionProviderImpl.java:126) ~[hibernate-core-6.6.11.Final.jar:6.6.11.Final]
 	at org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator$ConnectionProviderJdbcConnectionAccess.obtainConnection(JdbcEnvironmentInitiator.java:467) ~[hibernate-core-6.6.11.Final.jar:6.6.11.Final]
 	at org.hibernate.resource.transaction.backend.jdbc.internal.JdbcIsolationDelegate.delegateWork(JdbcIsolationDelegate.java:61) ~[hibernate-core-6.6.11.Final.jar:6.6.11.Final]
-	... 35 common frames omitted
-Caused by: java.net.SocketTimeoutException: Connect timed out
-	at java.base/sun.nio.ch.NioSocketImpl.timedFinishConnect(NioSocketImpl.java:546) ~[na:na]
-	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:592) ~[na:na]
-	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:327) ~[na:na]
-	at java.base/java.net.Socket.connect(Socket.java:751) ~[na:na]
-	at org.postgresql.core.PGStream.createSocket(PGStream.java:260) ~[postgresql-42.7.5.jar:42.7.5]
-	at org.postgresql.core.PGStream.<init>(PGStream.java:121) ~[postgresql-42.7.5.jar:42.7.5]
-	at org.postgresql.core.v3.ConnectionFactoryImpl.tryConnect(ConnectionFactoryImpl.java:140) ~[postgresql-42.7.5.jar:42.7.5]
-	at org.postgresql.core.v3.ConnectionFactoryImpl.openConnectionImpl(ConnectionFactoryImpl.java:268) ~[postgresql-42.7.5.jar:42.7.5]
-	... 49 common frames omitted
+	... 38 common frames omitted
 
-2025-04-05T06:06:48.183+05:30  WARN 7576 --- [sap] [main] org.hibernate.orm.deprecation            : HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
-2025-04-05T06:06:48.217+05:30  INFO 7576 --- [sap] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+2026-03-13T10:10:46.922+05:30  WARN 16876 --- [sap] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-03-13T10:10:46.977+05:30  INFO 16876 --- [sap] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
 	Database JDBC URL [Connecting through datasource 'HikariDataSource (null)']
 	Database driver: undefined/unknown
 	Database version: 12.0
@@ -96,17 +93,18 @@ Caused by: java.net.SocketTimeoutException: Connect timed out
 	Isolation level: undefined/unknown
 	Minimum pool size: undefined/unknown
 	Maximum pool size: undefined/unknown
-2025-04-05T06:06:51.213+05:30  INFO 7576 --- [sap] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
-2025-04-05T06:06:51.219+05:30  INFO 7576 --- [sap] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
-2025-04-05T06:06:52.096+05:30  INFO 7576 --- [sap] [main] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
-2025-04-05T06:06:55.151+05:30  WARN 7576 --- [sap] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
-2025-04-05T06:06:56.041+05:30  INFO 7576 --- [sap] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
-2025-04-05T06:06:56.155+05:30  INFO 7576 --- [sap] [main] o.a.k.clients.consumer.ConsumerConfig    : ConsumerConfig values: 
+2026-03-13T10:10:51.662+05:30  INFO 16876 --- [sap] [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-03-13T10:10:51.673+05:30  INFO 16876 --- [sap] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-03-13T10:10:52.875+05:30  INFO 16876 --- [sap] [restartedMain] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-03-13T10:10:57.555+05:30  WARN 16876 --- [sap] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-03-13T10:10:58.708+05:30  INFO 16876 --- [sap] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2026-03-13T10:10:59.087+05:30  INFO 16876 --- [sap] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8083 (http) with context path '/'
+2026-03-13T10:10:59.215+05:30  INFO 16876 --- [sap] [restartedMain] o.a.k.clients.consumer.ConsumerConfig    : ConsumerConfig values: 
 	allow.auto.create.topics = true
 	auto.commit.interval.ms = 5000
 	auto.include.jmx.reporter = true
 	auto.offset.reset = earliest
-	bootstrap.servers = [192.168.9.103:9093]
+	bootstrap.servers = [10.10.10.98:9092]
 	check.crcs = true
 	client.dns.lookup = use_all_dns_ips
 	client.id = consumer-c-1
@@ -200,37 +198,37 @@ Caused by: java.net.SocketTimeoutException: Connect timed out
 	ssl.truststore.type = JKS
 	value.deserializer = class org.apache.kafka.common.serialization.StringDeserializer
 
-2025-04-05T06:06:56.340+05:30  INFO 7576 --- [sap] [main] o.a.k.c.t.i.KafkaMetricsCollector        : initializing Kafka metrics collector
-2025-04-05T06:06:56.564+05:30  INFO 7576 --- [sap] [main] o.a.kafka.common.utils.AppInfoParser     : Kafka version: 3.8.1
-2025-04-05T06:06:56.565+05:30  INFO 7576 --- [sap] [main] o.a.kafka.common.utils.AppInfoParser     : Kafka commitId: 70d6ff42debf7e17
-2025-04-05T06:06:56.565+05:30  INFO 7576 --- [sap] [main] o.a.kafka.common.utils.AppInfoParser     : Kafka startTimeMs: 1743813416560
-2025-04-05T06:06:56.578+05:30  INFO 7576 --- [sap] [main] o.a.k.c.c.internals.LegacyKafkaConsumer  : [Consumer clientId=consumer-c-1, groupId=c] Subscribed to topic(s): hwEquipments
-2025-04-05T06:06:56.623+05:30  INFO 7576 --- [sap] [main] com.sap.SapApplication                   : Started SapApplication in 36.943 seconds (process running for 39.3)
-2025-04-05T06:06:57.754+05:30  INFO 7576 --- [sap] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] org.apache.kafka.clients.Metadata        : [Consumer clientId=consumer-c-1, groupId=c] Cluster ID: wyOXQMJmQ52VKFI8wD-1Rg
-2025-04-05T06:06:57.757+05:30  INFO 7576 --- [sap] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-c-1, groupId=c] Discovered group coordinator 192.168.9.105:9093 (id: 2147483645 rack: null)
-2025-04-05T06:06:57.766+05:30  INFO 7576 --- [sap] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-c-1, groupId=c] (Re-)joining group
-2025-04-05T06:06:57.868+05:30  INFO 7576 --- [sap] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-c-1, groupId=c] Request joining group due to: need to re-join with the given member-id: consumer-c-1-42c9d4fc-15e3-4022-bd7b-114e54ea437a
-2025-04-05T06:06:57.870+05:30  INFO 7576 --- [sap] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-c-1, groupId=c] (Re-)joining group
-2025-04-05T06:06:57.897+05:30  INFO 7576 --- [sap] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-c-1, groupId=c] Successfully joined group with generation Generation{generationId=1, memberId='consumer-c-1-42c9d4fc-15e3-4022-bd7b-114e54ea437a', protocol='range'}
-2025-04-05T06:06:57.920+05:30  INFO 7576 --- [sap] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-c-1, groupId=c] Finished assignment for group at generation 1: {consumer-c-1-42c9d4fc-15e3-4022-bd7b-114e54ea437a=Assignment(partitions=[hwEquipments-0, hwEquipments-1, hwEquipments-2])}
-2025-04-05T06:06:57.954+05:30  INFO 7576 --- [sap] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-c-1, groupId=c] Successfully synced group in generation Generation{generationId=1, memberId='consumer-c-1-42c9d4fc-15e3-4022-bd7b-114e54ea437a', protocol='range'}
-2025-04-05T06:06:57.956+05:30  INFO 7576 --- [sap] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-c-1, groupId=c] Notifying assignor about the new Assignment(partitions=[hwEquipments-0, hwEquipments-1, hwEquipments-2])
-2025-04-05T06:06:57.967+05:30  INFO 7576 --- [sap] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] k.c.c.i.ConsumerRebalanceListenerInvoker : [Consumer clientId=consumer-c-1, groupId=c] Adding newly assigned partitions: hwEquipments-0, hwEquipments-1, hwEquipments-2
-2025-04-05T06:06:58.022+05:30  INFO 7576 --- [sap] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-c-1, groupId=c] Found no committed offset for partition hwEquipments-2
-2025-04-05T06:06:58.023+05:30  INFO 7576 --- [sap] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-c-1, groupId=c] Found no committed offset for partition hwEquipments-1
-2025-04-05T06:06:58.024+05:30  INFO 7576 --- [sap] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-c-1, groupId=c] Found no committed offset for partition hwEquipments-0
-2025-04-05T06:06:58.131+05:30  INFO 7576 --- [sap] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] o.a.k.c.c.internals.SubscriptionState    : [Consumer clientId=consumer-c-1, groupId=c] Resetting offset for partition hwEquipments-0 to position FetchPosition{offset=124, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[192.168.9.103:9093 (id: 0 rack: null)], epoch=72}}.
-2025-04-05T06:06:58.153+05:30  INFO 7576 --- [sap] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] o.a.k.c.c.internals.SubscriptionState    : [Consumer clientId=consumer-c-1, groupId=c] Resetting offset for partition hwEquipments-2 to position FetchPosition{offset=129, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[192.168.9.105:9093 (id: 2 rack: null)], epoch=53}}.
-2025-04-05T06:06:58.155+05:30  INFO 7576 --- [sap] [kafka-coordinator-heartbeat-thread | c] o.a.k.c.c.internals.SubscriptionState    : [Consumer clientId=consumer-c-1, groupId=c] Resetting offset for partition hwEquipments-1 to position FetchPosition{offset=66, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[192.168.9.104:9093 (id: 1 rack: null)], epoch=73}}.
-2025-04-05T06:06:58.159+05:30  INFO 7576 --- [sap] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] o.s.k.l.KafkaMessageListenerContainer    : c: partitions assigned: [hwEquipments-0, hwEquipments-1, hwEquipments-2]
-2025-04-05T06:07:38.804+05:30  INFO 7576 --- [sap] [http-nio-8080-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
-2025-04-05T06:07:38.805+05:30  INFO 7576 --- [sap] [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
-2025-04-05T06:07:38.814+05:30  INFO 7576 --- [sap] [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 6 ms
-2025-04-05T06:07:39.269+05:30  INFO 7576 --- [sap] [http-nio-8080-exec-2] o.a.k.clients.producer.ProducerConfig    : ProducerConfig values: 
+2026-03-13T10:11:00.440+05:30  INFO 16876 --- [sap] [restartedMain] o.a.k.c.t.i.KafkaMetricsCollector        : initializing Kafka metrics collector
+2026-03-13T10:11:00.877+05:30  INFO 16876 --- [sap] [restartedMain] o.a.kafka.common.utils.AppInfoParser     : Kafka version: 3.8.1
+2026-03-13T10:11:00.879+05:30  INFO 16876 --- [sap] [restartedMain] o.a.kafka.common.utils.AppInfoParser     : Kafka commitId: 70d6ff42debf7e17
+2026-03-13T10:11:00.880+05:30  INFO 16876 --- [sap] [restartedMain] o.a.kafka.common.utils.AppInfoParser     : Kafka startTimeMs: 1773376860873
+2026-03-13T10:11:00.892+05:30  INFO 16876 --- [sap] [restartedMain] o.a.k.c.c.internals.LegacyKafkaConsumer  : [Consumer clientId=consumer-c-1, groupId=c] Subscribed to topic(s): hwEquipments
+2026-03-13T10:11:00.985+05:30  INFO 16876 --- [sap] [restartedMain] com.sap.SapApplication                   : Started SapApplication in 26.694 seconds (process running for 34.872)
+2026-03-13T10:11:03.095+05:30  INFO 16876 --- [sap] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] org.apache.kafka.clients.Metadata        : [Consumer clientId=consumer-c-1, groupId=c] Cluster ID: 8L_hBnx6T2GTyYkRzXsX8g
+2026-03-13T10:11:03.098+05:30  INFO 16876 --- [sap] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-c-1, groupId=c] Discovered group coordinator 10.10.10.98:9092 (id: 2147483647 rack: null)
+2026-03-13T10:11:03.109+05:30  INFO 16876 --- [sap] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-c-1, groupId=c] (Re-)joining group
+2026-03-13T10:11:03.189+05:30  INFO 16876 --- [sap] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-c-1, groupId=c] Request joining group due to: need to re-join with the given member-id: consumer-c-1-9122cb8f-46f8-4c3c-ae2f-e29629ed3370
+2026-03-13T10:11:03.206+05:30  INFO 16876 --- [sap] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-c-1, groupId=c] (Re-)joining group
+2026-03-13T10:11:06.298+05:30  INFO 16876 --- [sap] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-c-1, groupId=c] Successfully joined group with generation Generation{generationId=7, memberId='consumer-c-1-9122cb8f-46f8-4c3c-ae2f-e29629ed3370', protocol='range'}
+2026-03-13T10:11:06.348+05:30  INFO 16876 --- [sap] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-c-1, groupId=c] Finished assignment for group at generation 7: {consumer-c-1-9122cb8f-46f8-4c3c-ae2f-e29629ed3370=Assignment(partitions=[hwEquipments-0])}
+2026-03-13T10:11:06.385+05:30  INFO 16876 --- [sap] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-c-1, groupId=c] Successfully synced group in generation Generation{generationId=7, memberId='consumer-c-1-9122cb8f-46f8-4c3c-ae2f-e29629ed3370', protocol='range'}
+2026-03-13T10:11:06.389+05:30  INFO 16876 --- [sap] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-c-1, groupId=c] Notifying assignor about the new Assignment(partitions=[hwEquipments-0])
+2026-03-13T10:11:06.410+05:30  INFO 16876 --- [sap] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] k.c.c.i.ConsumerRebalanceListenerInvoker : [Consumer clientId=consumer-c-1, groupId=c] Adding newly assigned partitions: hwEquipments-0
+2026-03-13T10:11:06.468+05:30  INFO 16876 --- [sap] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] o.a.k.c.c.internals.ConsumerUtils        : Setting offset for partition hwEquipments-0 to the committed offset FetchPosition{offset=84, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[10.10.10.98:9092 (id: 0 rack: null)], epoch=absent}}
+2026-03-13T10:11:06.475+05:30  INFO 16876 --- [sap] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] o.s.k.l.KafkaMessageListenerContainer    : c: partitions assigned: [hwEquipments-0]
+2026-03-13T10:11:06.765+05:30  INFO 16876 --- [sap] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-03-13T10:11:07.837+05:30  WARN 16876 --- [sap] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] o.h.engine.jdbc.spi.SqlExceptionHelper   : SQL Error: 0, SQLState: 28000
+2026-03-13T10:11:07.838+05:30 ERROR 16876 --- [sap] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] o.h.engine.jdbc.spi.SqlExceptionHelper   : FATAL: role "enterpricedb" does not exist
+2026-03-13T10:20:03.379+05:30  INFO 16876 --- [sap] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] org.apache.kafka.clients.NetworkClient   : [Consumer clientId=consumer-c-1, groupId=c] Node -1 disconnected.
+2026-03-13T10:30:03.506+05:30  INFO 16876 --- [sap] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] org.apache.kafka.clients.NetworkClient   : [Consumer clientId=consumer-c-1, groupId=c] Node -1 disconnected.
+2026-03-13T14:57:43.234+05:30  INFO 16876 --- [sap] [http-nio-8083-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-03-13T14:57:43.263+05:30  INFO 16876 --- [sap] [http-nio-8083-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-03-13T14:57:43.326+05:30  INFO 16876 --- [sap] [http-nio-8083-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 51 ms
+2026-03-13T14:57:43.941+05:30  INFO 16876 --- [sap] [http-nio-8083-exec-1] o.a.k.clients.producer.ProducerConfig    : ProducerConfig values: 
 	acks = -1
 	auto.include.jmx.reporter = true
 	batch.size = 16384
-	bootstrap.servers = [192.168.9.103:9093]
+	bootstrap.servers = [10.10.10.98:9092]
 	buffer.memory = 33554432
 	client.dns.lookup = use_all_dns_ips
 	client.id = sap-producer-1
@@ -322,37 +320,36 @@ Caused by: java.net.SocketTimeoutException: Connect timed out
 	transactional.id = null
 	value.serializer = class org.apache.kafka.common.serialization.StringSerializer
 
-2025-04-05T06:07:39.276+05:30  INFO 7576 --- [sap] [http-nio-8080-exec-2] o.a.k.c.t.i.KafkaMetricsCollector        : initializing Kafka metrics collector
-2025-04-05T06:07:39.328+05:30  INFO 7576 --- [sap] [http-nio-8080-exec-2] o.a.k.clients.producer.KafkaProducer     : [Producer clientId=sap-producer-1] Instantiated an idempotent producer.
-2025-04-05T06:07:39.391+05:30  INFO 7576 --- [sap] [http-nio-8080-exec-2] o.a.kafka.common.utils.AppInfoParser     : Kafka version: 3.8.1
-2025-04-05T06:07:39.392+05:30  INFO 7576 --- [sap] [http-nio-8080-exec-2] o.a.kafka.common.utils.AppInfoParser     : Kafka commitId: 70d6ff42debf7e17
-2025-04-05T06:07:39.393+05:30  INFO 7576 --- [sap] [http-nio-8080-exec-2] o.a.kafka.common.utils.AppInfoParser     : Kafka startTimeMs: 1743813459391
-2025-04-05T06:07:39.475+05:30  INFO 7576 --- [sap] [kafka-producer-network-thread | sap-producer-1] org.apache.kafka.clients.Metadata        : [Producer clientId=sap-producer-1] Cluster ID: wyOXQMJmQ52VKFI8wD-1Rg
-2025-04-05T06:07:39.477+05:30  INFO 7576 --- [sap] [kafka-producer-network-thread | sap-producer-1] o.a.k.c.p.internals.TransactionManager   : [Producer clientId=sap-producer-1] ProducerId set to 80022 with epoch 0
-2025-04-05T06:13:30.017+05:30  INFO 7576 --- [sap] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
-2025-04-05T06:13:41.040+05:30  WARN 7576 --- [sap] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] o.h.engine.jdbc.spi.SqlExceptionHelper   : SQL Error: 0, SQLState: 08001
-2025-04-05T06:13:41.045+05:30 ERROR 7576 --- [sap] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] o.h.engine.jdbc.spi.SqlExceptionHelper   : The connection attempt failed.
-2025-04-05T06:15:23.313+05:30  INFO 7576 --- [sap] [RMI TCP Connection(18)-127.0.0.1] inMXBeanRegistrar$SpringApplicationAdmin : Application shutdown requested.
-2025-04-05T06:15:23.323+05:30  INFO 7576 --- [sap] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] k.c.c.i.ConsumerRebalanceListenerInvoker : [Consumer clientId=consumer-c-1, groupId=c] Revoke previously assigned partitions hwEquipments-0, hwEquipments-1, hwEquipments-2
-2025-04-05T06:15:23.324+05:30  INFO 7576 --- [sap] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] o.s.k.l.KafkaMessageListenerContainer    : c: partitions revoked: [hwEquipments-0, hwEquipments-1, hwEquipments-2]
-2025-04-05T06:15:23.325+05:30  INFO 7576 --- [sap] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-c-1, groupId=c] Member consumer-c-1-42c9d4fc-15e3-4022-bd7b-114e54ea437a sending LeaveGroup request to coordinator 192.168.9.105:9093 (id: 2147483645 rack: null) due to the consumer unsubscribed from all topics
-2025-04-05T06:15:23.327+05:30  INFO 7576 --- [sap] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-c-1, groupId=c] Resetting generation and member id due to: consumer pro-actively leaving the group
-2025-04-05T06:15:23.327+05:30  INFO 7576 --- [sap] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-c-1, groupId=c] Request joining group due to: consumer pro-actively leaving the group
-2025-04-05T06:15:23.327+05:30  INFO 7576 --- [sap] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] o.a.k.c.c.internals.LegacyKafkaConsumer  : [Consumer clientId=consumer-c-1, groupId=c] Unsubscribed all topics or patterns and assigned partitions
-2025-04-05T06:15:23.332+05:30  INFO 7576 --- [sap] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-c-1, groupId=c] Resetting generation and member id due to: consumer pro-actively leaving the group
-2025-04-05T06:15:23.332+05:30  INFO 7576 --- [sap] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-c-1, groupId=c] Request joining group due to: consumer pro-actively leaving the group
-2025-04-05T06:15:23.730+05:30  INFO 7576 --- [sap] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] o.apache.kafka.common.metrics.Metrics    : Metrics scheduler closed
-2025-04-05T06:15:23.732+05:30  INFO 7576 --- [sap] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] o.apache.kafka.common.metrics.Metrics    : Closing reporter org.apache.kafka.common.metrics.JmxReporter
-2025-04-05T06:15:23.735+05:30  INFO 7576 --- [sap] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] o.apache.kafka.common.metrics.Metrics    : Closing reporter org.apache.kafka.common.telemetry.internals.ClientTelemetryReporter
-2025-04-05T06:15:23.736+05:30  INFO 7576 --- [sap] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] o.apache.kafka.common.metrics.Metrics    : Metrics reporters closed
-2025-04-05T06:15:23.821+05:30  INFO 7576 --- [sap] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] o.a.kafka.common.utils.AppInfoParser     : App info kafka.consumer for consumer-c-1 unregistered
-2025-04-05T06:15:23.826+05:30  INFO 7576 --- [sap] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] o.s.k.l.KafkaMessageListenerContainer    : c: Consumer stopped
-2025-04-05T06:15:23.832+05:30  INFO 7576 --- [sap] [RMI TCP Connection(18)-127.0.0.1] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
-2025-04-05T06:15:23.844+05:30  INFO 7576 --- [sap] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
-2025-04-05T06:15:23.903+05:30  INFO 7576 --- [sap] [RMI TCP Connection(18)-127.0.0.1] o.a.k.clients.producer.KafkaProducer     : [Producer clientId=sap-producer-1] Closing the Kafka producer with timeoutMillis = 30000 ms.
-2025-04-05T06:15:23.934+05:30  INFO 7576 --- [sap] [RMI TCP Connection(18)-127.0.0.1] o.apache.kafka.common.metrics.Metrics    : Metrics scheduler closed
-2025-04-05T06:15:23.935+05:30  INFO 7576 --- [sap] [RMI TCP Connection(18)-127.0.0.1] o.apache.kafka.common.metrics.Metrics    : Closing reporter org.apache.kafka.common.metrics.JmxReporter
-2025-04-05T06:15:23.938+05:30  INFO 7576 --- [sap] [RMI TCP Connection(18)-127.0.0.1] o.apache.kafka.common.metrics.Metrics    : Closing reporter org.apache.kafka.common.telemetry.internals.ClientTelemetryReporter
-2025-04-05T06:15:23.941+05:30  INFO 7576 --- [sap] [RMI TCP Connection(18)-127.0.0.1] o.apache.kafka.common.metrics.Metrics    : Metrics reporters closed
-2025-04-05T06:15:23.953+05:30  INFO 7576 --- [sap] [RMI TCP Connection(18)-127.0.0.1] o.a.kafka.common.utils.AppInfoParser     : App info kafka.producer for sap-producer-1 unregistered
-2025-04-05T06:15:23.986+05:30  INFO 7576 --- [sap] [RMI TCP Connection(18)-127.0.0.1] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-03-13T14:57:43.948+05:30  INFO 16876 --- [sap] [http-nio-8083-exec-1] o.a.k.c.t.i.KafkaMetricsCollector        : initializing Kafka metrics collector
+2026-03-13T14:57:44.043+05:30  INFO 16876 --- [sap] [http-nio-8083-exec-1] o.a.k.clients.producer.KafkaProducer     : [Producer clientId=sap-producer-1] Instantiated an idempotent producer.
+2026-03-13T14:57:44.155+05:30  INFO 16876 --- [sap] [http-nio-8083-exec-1] o.a.kafka.common.utils.AppInfoParser     : Kafka version: 3.8.1
+2026-03-13T14:57:44.157+05:30  INFO 16876 --- [sap] [http-nio-8083-exec-1] o.a.kafka.common.utils.AppInfoParser     : Kafka commitId: 70d6ff42debf7e17
+2026-03-13T14:57:44.158+05:30  INFO 16876 --- [sap] [http-nio-8083-exec-1] o.a.kafka.common.utils.AppInfoParser     : Kafka startTimeMs: 1773394064155
+2026-03-13T14:57:44.204+05:30  INFO 16876 --- [sap] [kafka-producer-network-thread | sap-producer-1] org.apache.kafka.clients.Metadata        : [Producer clientId=sap-producer-1] Cluster ID: 8L_hBnx6T2GTyYkRzXsX8g
+2026-03-13T14:57:44.206+05:30  INFO 16876 --- [sap] [kafka-producer-network-thread | sap-producer-1] o.a.k.c.p.internals.TransactionManager   : [Producer clientId=sap-producer-1] ProducerId set to 3 with epoch 0
+2026-03-13T15:07:06.911+05:30  INFO 16876 --- [sap] [kafka-producer-network-thread | sap-producer-1] org.apache.kafka.clients.NetworkClient   : [Producer clientId=sap-producer-1] Node -1 disconnected.
+2026-03-13T15:16:44.257+05:30  INFO 16876 --- [sap] [kafka-producer-network-thread | sap-producer-1] org.apache.kafka.clients.NetworkClient   : [Producer clientId=sap-producer-1] Node -1 disconnected.
+2026-03-13T17:07:02.155+05:30  INFO 16876 --- [sap] [RMI TCP Connection(475)-127.0.0.1] inMXBeanRegistrar$SpringApplicationAdmin : Application shutdown requested.
+2026-03-13T17:07:02.946+05:30  INFO 16876 --- [sap] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] k.c.c.i.ConsumerRebalanceListenerInvoker : [Consumer clientId=consumer-c-1, groupId=c] Revoke previously assigned partitions hwEquipments-0
+2026-03-13T17:07:02.997+05:30  INFO 16876 --- [sap] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] o.s.k.l.KafkaMessageListenerContainer    : c: partitions revoked: [hwEquipments-0]
+2026-03-13T17:07:03.011+05:30  INFO 16876 --- [sap] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-c-1, groupId=c] Member consumer-c-1-9122cb8f-46f8-4c3c-ae2f-e29629ed3370 sending LeaveGroup request to coordinator 10.10.10.98:9092 (id: 2147483647 rack: null) due to the consumer unsubscribed from all topics
+2026-03-13T17:07:03.044+05:30  INFO 16876 --- [sap] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-c-1, groupId=c] Resetting generation and member id due to: consumer pro-actively leaving the group
+2026-03-13T17:07:03.046+05:30  INFO 16876 --- [sap] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-c-1, groupId=c] Request joining group due to: consumer pro-actively leaving the group
+2026-03-13T17:07:03.053+05:30  INFO 16876 --- [sap] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] o.a.k.c.c.internals.LegacyKafkaConsumer  : [Consumer clientId=consumer-c-1, groupId=c] Unsubscribed all topics or patterns and assigned partitions
+2026-03-13T17:07:03.140+05:30  INFO 16876 --- [sap] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-c-1, groupId=c] Resetting generation and member id due to: consumer pro-actively leaving the group
+2026-03-13T17:07:03.142+05:30  INFO 16876 --- [sap] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-c-1, groupId=c] Request joining group due to: consumer pro-actively leaving the group
+2026-03-13T17:07:03.231+05:30  INFO 16876 --- [sap] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] o.apache.kafka.common.metrics.Metrics    : Metrics scheduler closed
+2026-03-13T17:07:03.233+05:30  INFO 16876 --- [sap] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] o.apache.kafka.common.metrics.Metrics    : Closing reporter org.apache.kafka.common.metrics.JmxReporter
+2026-03-13T17:07:03.237+05:30  INFO 16876 --- [sap] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] o.apache.kafka.common.metrics.Metrics    : Closing reporter org.apache.kafka.common.telemetry.internals.ClientTelemetryReporter
+2026-03-13T17:07:03.241+05:30  INFO 16876 --- [sap] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] o.apache.kafka.common.metrics.Metrics    : Metrics reporters closed
+2026-03-13T17:07:03.311+05:30  INFO 16876 --- [sap] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] o.a.kafka.common.utils.AppInfoParser     : App info kafka.consumer for consumer-c-1 unregistered
+2026-03-13T17:07:03.330+05:30  INFO 16876 --- [sap] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] o.s.k.l.KafkaMessageListenerContainer    : c: Consumer stopped
+2026-03-13T17:07:03.384+05:30  INFO 16876 --- [sap] [RMI TCP Connection(475)-127.0.0.1] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2026-03-13T17:07:03.481+05:30  INFO 16876 --- [sap] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2026-03-13T17:07:03.540+05:30  INFO 16876 --- [sap] [RMI TCP Connection(475)-127.0.0.1] o.a.k.clients.producer.KafkaProducer     : [Producer clientId=sap-producer-1] Closing the Kafka producer with timeoutMillis = 30000 ms.
+2026-03-13T17:07:03.560+05:30  INFO 16876 --- [sap] [RMI TCP Connection(475)-127.0.0.1] o.apache.kafka.common.metrics.Metrics    : Metrics scheduler closed
+2026-03-13T17:07:03.561+05:30  INFO 16876 --- [sap] [RMI TCP Connection(475)-127.0.0.1] o.apache.kafka.common.metrics.Metrics    : Closing reporter org.apache.kafka.common.metrics.JmxReporter
+2026-03-13T17:07:03.562+05:30  INFO 16876 --- [sap] [RMI TCP Connection(475)-127.0.0.1] o.apache.kafka.common.metrics.Metrics    : Closing reporter org.apache.kafka.common.telemetry.internals.ClientTelemetryReporter
+2026-03-13T17:07:03.563+05:30  INFO 16876 --- [sap] [RMI TCP Connection(475)-127.0.0.1] o.apache.kafka.common.metrics.Metrics    : Metrics reporters closed
+2026-03-13T17:07:03.578+05:30  INFO 16876 --- [sap] [RMI TCP Connection(475)-127.0.0.1] o.a.kafka.common.utils.AppInfoParser     : App info kafka.producer for sap-producer-1 unregistered
+2026-03-13T17:07:03.646+05:30  INFO 16876 --- [sap] [RMI TCP Connection(475)-127.0.0.1] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'

@@ -12,6 +12,9 @@ import org.springframework.stereotype.Service;
 public class SecondarypackingrService {
 
     private static final String TOPIC = "secondaryPacking"; // Kafka topic name
+    
+    private static final String TOPIC2 = "secondaryPackDetails"; // Kafka topic name
+
 
     @Autowired
     private KafkaTemplate<String, String> kafkaTemplate;
@@ -32,4 +35,20 @@ public class SecondarypackingrService {
             e.printStackTrace();
         }
     }
+    public void sendMessagedetails(Object data) {
+        try {
+            // Convert Java object to JSON string
+            String jsonMessage = objectMapper.writeValueAsString(data);
+
+            // Send message to Kafka topic
+            kafkaTemplate.send(TOPIC2, jsonMessage);
+
+            System.out.println("Produced Message: " + jsonMessage);
+        } catch (JsonProcessingException e) {
+            e.printStackTrace();
+        }
+    }
+    
+    
+    
 }
