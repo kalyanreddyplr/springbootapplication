@@ -18,5 +18,6 @@ public class SecondarypackingController {
     public String sendMessage(@RequestBody SecondaryPackingDTO mainRequestDTO) {
         kafkaProducerService.sendMessage(mainRequestDTO);  // Send message to Kafka topic
         return "Message sent successfully!";
+        
     }
 }
